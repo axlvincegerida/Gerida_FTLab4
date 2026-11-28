@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order Printing | Print &amp; Perk Café</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html#home"><img alt="" src="image/logo.png"><span>Print &amp; Perk Café</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a class="l" href="index.html#home">Home</a></li>
+        <li><a class="l" href="index.html#printing">Printing Services</a></li>
+        <li><a class="l" href="index.html#menu">Coffee &amp; Snacks</a></li>
+        <li><a class="l active" href="order-print.html">Order Printing</a></li>
+        <li><a class="l" href="index.html#promos">Promotions</a></li>
+        <li><a class="l" href="index.html#about">About Us</a></li>
+        <li><a class="l" href="index.html#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="order">
+    <p class="eyebrow">Order Printing</p>
+    <h1>Send your printing request</h1>
+    <p class="lead">Tell us what you need printed. This is a request, not a confirmed order. We review it and confirm the price, file requirements, completion time and pickup.</p>
+    <ol class="steps">
+      <li>Fill in the form below.</li>
+      <li>Take a screenshot and send it to the shop.</li>
+      <li>We confirm price and timing.</li>
+      <li>Pick up your prints and grab a coffee.</li>
+    </ol>
+    <form class="form-card" id="orderForm">
+      <div class="formgrid">
+        <label for="name">Your name<input id="name" name="name" autocomplete="name" required></label>
+        <label for="contactInfo">Phone or email<input id="contactInfo" name="contactInfo" required></label>
+        <label for="doctype">Document type
+          <select id="doctype" name="doctype"><option>School assignment or project</option><option>Report or research paper</option><option>Form or certificate</option><option>Handout or reviewer</option><option>Business document</option><option>Other</option></select>
+        </label>
+        <label for="paper">Paper size
+          <select id="paper" name="paper"><option>Short (8.5 × 11 in)</option><option>A4</option><option>Legal (8.5 × 13 in)</option><option>Other</option></select>
+        </label>
+        <label for="color">Color
+          <select id="color" name="color"><option>Black &amp; white</option><option>Full color</option><option>Mixed</option></select>
+        </label>
+        <label for="copies">Number of copies<input id="copies" name="copies" type="number" min="1" value="1"></label>
+        <label for="pickup">Preferred pickup time<input id="pickup" name="pickup" type="datetime-local"></label>
+        <label for="pages">Estimated pages<input id="pages" name="pages" type="number" min="1" placeholder="e.g. 12"></label>
+        <label class="full" for="notes">Notes (binding, double-sided, file link)<textarea id="notes" name="notes"></textarea></label>
+        <p class="full notice"><strong>How to send:</strong> This form does not send by itself. After filling it in, take a screenshot and send it with your file to the Print &amp; Perk Café Facebook page. You can also text your details to 0997-876-2347.</p>
+        <div class="full"><button class="btn ghost" type="reset">Clear form</button></div>
+      </div>
+    </form>
+    <div class="cta"><a class="btn ghost" href="index.html">&larr; Back to Home</a></div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Print &amp; Perk Café · Printing • Coffee • Snacks</span><span>Initial website draft</span></div></footer>
+
+</body>
+</html>
